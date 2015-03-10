@@ -1,0 +1,3 @@
+## **Welcome to the SleepGaurdWithBackEnd wiki!**
+This Android app has been built using Android Studio. The backend has been implemented with Google App Engine and GCM is the messaging service. The application contains cloud endpoints for future portability to iOS app.
+This application detects sounds levels on Android phones and reports the user maximum most sound noise in geofenced area of a sleeping device.
